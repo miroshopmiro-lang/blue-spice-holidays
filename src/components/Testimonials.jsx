@@ -80,9 +80,18 @@ export default function Testimonials() {
                 “{t.quote}”
               </blockquote>
               <figcaption className="mt-8 flex items-center gap-4">
-                <img src={t.photo} alt={t.author} width={48} height={48} className="h-12 w-12 rounded-full object-cover" loading="lazy" />
+                {t.photo ? (
+                  <img src={t.photo} alt={t.author} width={48} height={48} className="h-12 w-12 rounded-full object-cover" loading="lazy" />
+                ) : (
+                  <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-accent/15 text-base font-semibold text-brand-ink">
+                    {t.author.charAt(0)}
+                  </span>
+                )}
                 <div>
-                  <p className="text-sm font-medium text-brand-ink">{t.author} · <span className="text-brand-muted">{t.city}</span></p>
+                  <p className="text-sm font-medium text-brand-ink">
+                    {t.author}
+                    {t.city && <> · <span className="text-brand-muted">{t.city}</span></>}
+                  </p>
                   <p className="mt-0.5 text-sm text-brand-muted">{t.trip} · {t.date}</p>
                   <p className="mt-1 text-xs font-medium uppercase tracking-wide text-green-700">✓ Verified Blue Spice Holiday</p>
                 </div>

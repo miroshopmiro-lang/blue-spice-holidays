@@ -143,7 +143,36 @@ export const CURATED_PACKAGES = [
   }
 ];
 
+// Newest first. Quotes are from Blue Spice's Google reviews (some trimmed with "…");
+// reviews without a profile photo show the author's initial instead.
 export const TESTIMONIALS = [
+  {
+    id: 6,
+    quote: "Our Kerala trip with Blue Spice Holidays was truly a wonderful and unforgettable experience! From the warm welcome with beautiful roses on our arrival to the final drop on the last day, every single moment of our 5-day trip was amazing, beautiful, and thoughtfully managed. … Highly recommended!",
+    author: "Jitesh Kumar",
+    city: "",
+    trip: "Kerala Tour",
+    date: "November 2026",
+    photo: ""
+  },
+  {
+    id: 5,
+    quote: "Our friends booked a itinerary by Blue Spice Holiday for our 45 year marriage. … Blue Spice Holiday by Nimmiish and his fantastic driver Habi arranged a fantastic itinerary in Kerala. It was heaven on earth. The 4 and 5 stars hotels were wohw. The food was delicious.",
+    author: "Marie-Jose & Jan",
+    city: "",
+    trip: "Kerala Anniversary Trip",
+    date: "November 2026",
+    photo: ""
+  },
+  {
+    id: 4,
+    quote: "We recently visited Andaman with Blue Spice Holidays, the trip was excellent and hassle free. The services which they provided were exceptionally good, especially our tour guide Ganesh, and we recommend Blue Spice Holidays to everyone who are planning to visit Andaman.",
+    author: "Aswin Sathyan",
+    city: "",
+    trip: "Andaman Tour",
+    date: "October 2026",
+    photo: ""
+  },
   {
     id: 1,
     quote: "We had an absolutely wonderful experience with Blue Spice Holidays on our trip to Thailand! From flights and hotels to daily tours, everything was perfectly organized. The team was professional, responsive, and attentive to every detail. Highly recommended for anyone planning an international vacation!",
