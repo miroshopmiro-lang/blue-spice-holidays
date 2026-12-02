@@ -104,6 +104,22 @@ export default function ContactPage() {
                 </div>
               </a>
 
+              <a
+                href="https://www.google.com/maps?cid=13268797669224766123"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 p-5 rounded-premium border border-brand-surface-cool bg-white hover:border-brand-ink transition-colors"
+                data-umami-event="Office Map Contact Page Click"
+              >
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-accent/10 text-brand-accent">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                </span>
+                <address className="not-italic">
+                  <p className="text-[10px] uppercase font-bold tracking-wider text-brand-muted">Our Office</p>
+                  <p className="text-sm font-semibold text-brand-ink mt-0.5">Shreeji, Temple Road, Kadavanthra, Kochi, Kerala 682020</p>
+                </address>
+              </a>
+
               {/* Separate, Noticeable Social Media Buttons */}
               <div className="pt-2">
                 <p className="text-xs font-bold uppercase tracking-wider text-brand-muted mb-3">Connect On Social Media</p>

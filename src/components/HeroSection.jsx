@@ -683,14 +683,18 @@ export default memo(function HeroSection({
       {/* Content overlay */}
       <div className="relative z-30 mx-auto flex h-full max-w-7xl flex-col justify-between px-6 pb-28 pt-40 sm:pt-44 lg:pt-48 lg:px-8">
         <div className="flex flex-1 flex-col justify-center max-w-3xl">
-          <motion.p
+          {/* The page's one h1: fixed, keyword-bearing, styled exactly like the
+              old gold eyebrow line. The rotating slide title below stays visually
+              identical but is a <p>, so crawlers see a stable "travel agency in
+              Kochi" heading instead of whichever slide happened to be showing. */}
+          <motion.h1
             {...enter(12, 0.6, 0.2)}
             className="mb-4 text-[10px] font-semibold uppercase tracking-[0.25em] text-gold font-mono"
           >
-            BORN IN 2009 · MICRO LEVEL CUSTOMISED PLANNING
-          </motion.p>
+            Top rated travel agency in Kochi · Since 2009
+          </motion.h1>
 
-          <motion.h1
+          <motion.p
             key={`title-${index}`}
             {...enter(20, 0.8, 0, [0.22, 1, 0.36, 1])}
             className="font-display text-4xl font-bold leading-[1.08] text-white sm:text-6xl lg:text-7xl tracking-tight"
@@ -699,7 +703,7 @@ export default memo(function HeroSection({
             <span className="block mt-2 text-gold text-2xl sm:text-3xl lg:text-4xl font-normal italic font-display">
               {activeSlide.tagline}
             </span>
-          </motion.h1>
+          </motion.p>
 
           <motion.p
             key={`desc-${index}`}

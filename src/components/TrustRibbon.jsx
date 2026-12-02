@@ -2,9 +2,9 @@ import { useEffect, useState, useRef } from 'react';
 import { useInView } from 'framer-motion';
 
 function CountUp({ value }) {
-  const [displayValue, setDisplayValue] = useState('0');
+  const [displayValue, setDisplayValue] = useState(value);
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.5 });
+  const isInView = useInView(ref, { once: true, amount: 0 });
 
   useEffect(() => {
     if (!isInView) return;

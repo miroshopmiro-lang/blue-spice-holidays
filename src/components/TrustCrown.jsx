@@ -46,10 +46,10 @@ export default function TrustCrown() {
         {/* Rating and Description */}
         <div className="flex items-center gap-3.5 text-center md:text-left flex-col md:flex-row">
           <div>
-            <h4 className="font-display text-sm font-bold text-ink flex items-center gap-2 justify-center md:justify-start">
+            <p className="font-display text-sm font-bold text-ink flex items-center gap-2 justify-center md:justify-start">
               Verified 5.0/5 Star Rating
               <span className="text-[10px] bg-gold/20 text-gold-hover border border-gold/30 px-2 py-0.5 rounded-full uppercase tracking-wider font-mono">Google</span>
-            </h4>
+            </p>
             {/* 5 star icons */}
             <div className="flex items-center gap-0.5 mt-1 justify-center md:justify-start">
               {[...Array(5)].map((_, i) => (

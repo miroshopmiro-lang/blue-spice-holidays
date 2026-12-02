@@ -111,6 +111,10 @@ export default function Footer() {
           <p className="text-xs text-white/60 max-w-md leading-relaxed">
             Headquartered in Kochi, Kerala. Crafting micro-level customized planning and 24/7 on-ground coordination across India and worldwide destinations.
           </p>
+          <address className="not-italic text-xs text-white/60 max-w-md leading-relaxed mt-3">
+            Shreeji, Temple Road, Kadavanthra, Kochi, Kerala 682020 ·{' '}
+            <a href="tel:+919388599000" className="hover:text-gold transition-colors">+91 93885 99000</a>
+          </address>
         </div>
 
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">

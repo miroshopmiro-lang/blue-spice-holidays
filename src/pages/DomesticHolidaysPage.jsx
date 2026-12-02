@@ -1,4 +1,13 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { DESTINATIONS } from '../data/travelData';
+import { packagePath } from '../data/seo';
+
+// Each showcase card links to its full day-by-day package page when one exists.
+const pathForLocation = (location) => {
+  const dest = DESTINATIONS.find((d) => d.name.toLowerCase() === String(location).toLowerCase());
+  return dest ? packagePath(dest) : null;
+};
 import { CURATED_PACKAGES } from '../data/travelData';
 import GroundTeams from '../components/GroundTeams';
 import BrochureStrip from '../components/BrochureStrip';
@@ -123,6 +132,7 @@ export default function DomesticHolidaysPage() {
 
       {/* Packages Grid */}
       <section className="py-20 max-w-7xl mx-auto px-6 lg:px-8">
+        <h2 className="sr-only">Domestic tour packages from Kochi</h2>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {DOMESTIC_PACKAGES.map((pkg) => (
             <div key={pkg.id} className="bg-white border border-brand-surface-cool rounded-premium overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
@@ -157,6 +167,15 @@ export default function DomesticHolidaysPage() {
                   <p className="text-sm text-brand-muted leading-relaxed mb-6">
                     {pkg.accommodations || "Premium boutique properties and heritage stays aligned to your comfort."}
                   </p>
+                  {pathForLocation(pkg.location) && (
+                    <Link
+                      to={pathForLocation(pkg.location)}
+                      className="inline-flex items-center gap-1 mb-4 text-xs font-bold uppercase tracking-wider text-brand-accent hover:text-brand-ink transition-colors"
+                    >
+                      Full {pkg.location} tour package &rarr;
+                    </Link>
+                  )}
+
 
                   {/* Toggle Itinerary Preview */}
                   <button 
