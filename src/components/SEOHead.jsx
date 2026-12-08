@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom';
 
 const DEFAULT_TITLE = "Blue Spice Holidays · Bespoke Indian Journeys";
 const DEFAULT_DESC = "⭐⭐⭐⭐⭐ 5 Star reviewed company | 15+ years bespoke. Micro Level Customised Planning since 2009. Curated journeys across India for families, couples and corporate travelers.";
-const DEFAULT_IMAGE = "/images/domestic_curation_hero.webp";
+const DEFAULT_IMAGE = "/images/og-international.jpg";
 const BASE_URL = "https://bluespiceholidays.com";
 
 /**
